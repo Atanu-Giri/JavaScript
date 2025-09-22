@@ -1,3 +1,4 @@
+
 const date = document.querySelector('.date');
 const nowTime = document.querySelector('.time');
 

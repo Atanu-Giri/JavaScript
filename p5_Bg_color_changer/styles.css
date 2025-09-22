@@ -1,0 +1,27 @@
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: aliceblue;
+    
+
+}
+nav a {
+  display: inline-block;
+  min-width: 9rem;
+  padding: 0.5rem;
+  border-radius: 0.2rem;
+  border: solid 1px rgb(22, 22, 22);
+  text-align: center;
+  color: #1b1b1b;
+  margin: 5px;
+}
+
+.box {
+    text-align: center;
+
+}
+ main {
+  height: 100vh;
+ }

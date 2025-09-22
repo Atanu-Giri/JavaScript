@@ -1,0 +1,41 @@
+body {
+    background-color: aliceblue;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:white ;
+}
+nav a {
+  display: inline-block;
+  min-width: 9rem;
+  padding: 0.5rem;
+  border-radius: 0.2rem;
+  border: solid 1px rgb(22, 22, 22);
+  text-align: center;
+  color: #1b1b1b;
+  margin: 10px;
+}
+#heading {
+    text-align: center;
+    margin: 30px 0 0 0;
+}
+h1{
+    background-color:cornflowerblue;
+
+}
+main {
+text-align: center;
+}
+
+#guess {
+    font-size:350%;
+    display: block;
+}
+#subt {
+    background-color: greenyellow;
+    display: inline;
+    margin-bottom: 50px;
+}
